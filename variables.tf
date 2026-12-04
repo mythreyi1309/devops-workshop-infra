@@ -34,6 +34,7 @@ variable "ingress_rules" {
   }))
   nullable = false
 }
+
 # -------------------------Jenkins file variables-------------------
 variable "fileName" { type = string }
 variable "filePermission" { type = string }
